@@ -6,7 +6,7 @@ I’m the kind of person who lets an idea sit in her head for a while, thinks th
 
 ## Currently building
 
-I’m building **[Tenvero](#)**, a private tenancy-management platform that helps landlords and tenants keep shared rental records organised.
+I’m building **[Replay](https://github.com/lilpookie404/Replay)**, an AI evaluation tool to check whether LLM-written trading rules follow the user’s intended logic before backtesting.
 
 ## My stack
 
